@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-label="Contribution streak">
+<title>Contribution streak</title>
+<style>
+.s{font-family:'Segoe UI Variable Display','Segoe UI',Inter,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}.m{font-family:'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono',monospace}
+.fl{animation:fl 1.4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center bottom}@keyframes fl{0%{transform:scale(1,1)}100%{transform:scale(.9,1.08)}}.fi{animation:fi .8s ease-out both}@keyframes fi{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:none}}
+</style>
+<rect x="1" y="1" width="998" height="208" rx="18" fill="#0f1115" stroke="#262a31"/>
+<g class="fi"><text x="180" y="112" text-anchor="middle" class="s" font-size="44" font-weight="800" fill="#f0efe9">—</text><text x="180" y="142" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#dcdad4">Total Contributions</text><text x="180" y="163" text-anchor="middle" class="m" font-size="10" fill="#5b616b">last 12 months</text></g>
+<line x1="335" y1="40" x2="335" y2="170" stroke="#262a31"/><line x1="665" y1="40" x2="665" y2="170" stroke="#262a31"/>
+<circle cx="500" cy="104" r="42" fill="none" stroke="#22262d" stroke-width="6"/>
+<circle cx="500" cy="104" r="42" fill="none" stroke="#ff8a3d" stroke-width="6" stroke-linecap="round" transform="rotate(-90 500 104)" stroke-dasharray="0.0 263.9"><animate attributeName="stroke-dasharray" values="0 263.9;0.0 263.9" dur="1.4s" fill="freeze"/></circle>
+<circle cx="500" cy="62" r="17" fill="#0f1115"/>
+<g transform="translate(0,-29)"><g class="fl"><path d="M500 46c-9 11-16 18-16 29a16 16 0 0 0 32 0c0-6-3-11-6-15-1 5-4 8-7 8 2-8 0-15-3-22z" fill="#ff8a3d"/><path d="M500 66c-4 5-7 8-7 13a7 7 0 0 0 14 0c0-4-3-8-7-13z" fill="#ffd166"/></g></g>
+<text x="500" y="117" text-anchor="middle" class="s" font-size="36" font-weight="800" fill="#f0efe9">—</text><text x="500" y="176" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#ff8a3d">Current Streak</text>
+<text x="500" y="194" text-anchor="middle" class="m" font-size="10" fill="#5b616b"></text>
+<g class="fi" style="animation-delay:.3s"><text x="820" y="112" text-anchor="middle" class="s" font-size="44" font-weight="800" fill="#f0efe9">—</text><text x="820" y="142" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#dcdad4">Longest Streak</text><text x="820" y="163" text-anchor="middle" class="m" font-size="10" fill="#5b616b">in the last 12 months</text></g>
+</svg>

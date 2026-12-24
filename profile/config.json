@@ -1,0 +1,60 @@
+{
+  "username": "Kavishkaveni",
+  "name": "Kavishkaveni Mahendran",
+  "roles": [
+    "Associate Software Engineer @ QCETL",
+    "Flutter · FastAPI · Rust · .NET",
+    "Building banking & fraud APIs",
+    "Learning AI engineering"
+  ],
+  "location": "Sri Lanka",
+  "work": "QCETL (Private) Limited · since July 2025",
+  "learning": "Learning: AI Engineering · Machine Learning",
+  "avatar": "profile/assets/avatar.png",
+  "orbit_icons": ["flutter", "python", "rust", "fastapi", "dotnet", "nextjs"],
+  "about": [
+    ["them", "Hey! Quick intro?"],
+    ["me", "Hi, I'm Kavishkaveni, an Associate Software Engineer at QCETL in Sri Lanka."],
+    ["me", "I build POS products end to end: Flutter apps, FastAPI and Rust microservices, and a Next.js admin dashboard."],
+    ["them", "What are you working on?"],
+    ["me", "Payments, push notifications and AI reports at work, plus banking and fraud detection APIs on the side."],
+    ["me", "Right now I'm learning AI engineering. Happy to talk Flutter, FastAPI or clean API design!"]
+  ],
+  "stack": [
+    {
+      "label": "MOBILE & FRONTEND",
+      "color": "#ff8a3d",
+      "icons": ["flutter", "dart", "react", "nextjs", "typescript", "javascript", "html5", "css"]
+    },
+    {
+      "label": "BACKEND & DATA",
+      "color": "#ffd166",
+      "icons": ["python", "fastapi", "rust", "dotnet", "postgresql", "sqlite", "sqlalchemy", "firebase"]
+    },
+    {
+      "label": "CLOUD · DEVOPS · AI",
+      "color": "#7ee2a8",
+      "icons": ["docker", "githubactions", "git", "googlecloud", "nginx", "linux", "scikitlearn", "numpy", "postman"]
+    }
+  ],
+  "projects": [
+    {
+      "repo": "mini-banking-api",
+      "title": "mini-banking-api",
+      "description": "Core banking REST API in ASP.NET Core: JWT login, accounts, all-or-nothing transfers and a full audit trail. Money never goes missing or negative.",
+      "language": "C#",
+      "language_color": "#178600",
+      "icons": ["dotnet", "jsonwebtokens", "swagger", "docker", "githubactions"],
+      "colors": ["#ffb067", "#ff8a3d"]
+    },
+    {
+      "repo": "fraud-detection-api",
+      "title": "fraud-detection-api",
+      "description": "Real-time fraud scoring for card and account transactions with FastAPI and scikit-learn, clear reason codes and an analyst review flow.",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "icons": ["fastapi", "scikitlearn", "postgresql", "docker", "githubactions"],
+      "colors": ["#b4ebbd", "#7ed69a"]
+    }
+  ]
+}

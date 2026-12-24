@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="320" viewBox="0 0 495 320" role="img" aria-label="Most used languages">
+<title>Most used languages</title>
+<style>
+.s{font-family:'Segoe UI Variable Display','Segoe UI',Inter,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}.m{font-family:'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono',monospace}
+.fi{animation:fi .6s ease-out both}@keyframes fi{0%{opacity:0;transform:translateX(8px)}100%{opacity:1;transform:none}}
+</style>
+<rect x="1" y="1" width="493" height="318" rx="18" fill="#0f1115" stroke="#262a31"/>
+<text x="28" y="44" class="s" font-size="19" font-weight="700" fill="#f0efe9">Most Used Languages</text>
+<circle cx="150" cy="178" r="74" fill="none" stroke="#22262d" stroke-width="38"/><text x="150" y="183" text-anchor="middle" class="s" font-size="14" fill="#8b919a">soon</text><text x="300" y="178" class="m" font-size="11" fill="#8b919a">Refreshes after the first run</text></svg>

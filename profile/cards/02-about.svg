@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="532" viewBox="0 0 1000 532" role="img" aria-label="About me">
+<title>About me</title>
+<style>
+.s{font-family:'Segoe UI Variable Display','Segoe UI',Inter,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}.m{font-family:'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono',monospace}
+.hd{animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}
+.b0{animation:b0 18.6s ease-out infinite}@keyframes b0{0%,5.4%{opacity:0;transform:translateY(10px)}9.4%,94%{opacity:1;transform:none}100%{opacity:0}}
+.b1{animation:b1 18.6s ease-out infinite}@keyframes b1{0%,14.0%{opacity:0;transform:translateY(10px)}18.0%,94%{opacity:1;transform:none}100%{opacity:0}}
+.b2{animation:b2 18.6s ease-out infinite}@keyframes b2{0%,22.6%{opacity:0;transform:translateY(10px)}26.6%,94%{opacity:1;transform:none}100%{opacity:0}}
+.b3{animation:b3 18.6s ease-out infinite}@keyframes b3{0%,31.2%{opacity:0;transform:translateY(10px)}35.2%,94%{opacity:1;transform:none}100%{opacity:0}}
+.b4{animation:b4 18.6s ease-out infinite}@keyframes b4{0%,39.8%{opacity:0;transform:translateY(10px)}43.8%,94%{opacity:1;transform:none}100%{opacity:0}}
+.b5{animation:b5 18.6s ease-out infinite}@keyframes b5{0%,48.4%{opacity:0;transform:translateY(10px)}52.4%,94%{opacity:1;transform:none}100%{opacity:0}}
+
+</style>
+<rect x="1" y="1" width="998" height="530" rx="18" fill="#0f1115" stroke="#262a31"/>
+<circle cx="52" cy="50" r="20" fill="#20242b" stroke="#ff8a3d" stroke-opacity=".7"/><text x="52" y="57" text-anchor="middle" class="s" font-size="18" font-weight="800" fill="#f0efe9">K</text><circle class="hd" cx="67" cy="64" r="5" fill="#7ee2a8" stroke="#0f1115" stroke-width="2"/><text x="84" y="47" class="s" font-size="15" font-weight="700" fill="#f0efe9">Kavishkaveni Mahendran</text><text x="84" y="66" class="m" font-size="11" fill="#7ee2a8">online · probably shipping a microservice</text><text x="972" y="52" text-anchor="end" class="m" font-size="10" letter-spacing="1.5" fill="#5b616b">ABOUT ME</text><line x1="20" y1="84" x2="980" y2="84" stroke="#262a31"/>
+<g class="b0"><rect x="799.4" y="104" width="164.6" height="41" rx="16" fill="#ff8a3d"/><text x="816.4" y="129" class="s" font-size="14.5" font-weight="600" fill="#1a1208">Hey! Quick intro?</text></g>
+<g class="b1"><rect x="36.0" y="157" width="525.8" height="62" rx="16" fill="#1d2128"/><text x="53.0" y="182" class="s" font-size="14.5" font-weight="400" fill="#e6e4de">Hi, I&#x27;m Kavishkaveni, an Associate Software Engineer at QCETL in</text><text x="53.0" y="203" class="s" font-size="14.5" font-weight="400" fill="#e6e4de">Sri Lanka.</text></g>
+<g class="b2"><rect x="36.0" y="231" width="518.2" height="62" rx="16" fill="#1d2128"/><text x="53.0" y="256" class="s" font-size="14.5" font-weight="400" fill="#e6e4de">I build POS products end to end: Flutter apps, FastAPI and Rust</text><text x="53.0" y="277" class="s" font-size="14.5" font-weight="400" fill="#e6e4de">microservices, and a Next.js admin dashboard.</text></g>
+<g class="b3"><rect x="745.6" y="305" width="218.4" height="41" rx="16" fill="#ff8a3d"/><text x="762.6" y="330" class="s" font-size="14.5" font-weight="600" fill="#1a1208">What are you working on?</text></g>
+<g class="b4"><rect x="36.0" y="358" width="533.5" height="62" rx="16" fill="#1d2128"/><text x="53.0" y="383" class="s" font-size="14.5" font-weight="400" fill="#e6e4de">Payments, push notifications and AI reports at work, plus banking</text><text x="53.0" y="404" class="s" font-size="14.5" font-weight="400" fill="#e6e4de">and fraud detection APIs on the side.</text></g>
+<g class="b5"><rect x="36.0" y="432" width="502.8" height="62" rx="16" fill="#1d2128"/><text x="53.0" y="457" class="s" font-size="14.5" font-weight="400" fill="#e6e4de">Right now I&#x27;m learning AI engineering. Happy to talk Flutter,</text><text x="53.0" y="478" class="s" font-size="14.5" font-weight="400" fill="#e6e4de">FastAPI or clean API design!</text></g>
+</svg>
