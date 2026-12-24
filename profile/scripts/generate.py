@@ -774,7 +774,7 @@ def card_trophies(cfg, st):
     if st:
         created = dt.datetime.fromisoformat(st["created_at"].replace("Z", "+00:00")).date()
         years = (dt.date.today() - created).days / 365.25
-        specs = TROPHY_SPECS
+    specs = TROPHY_SPECS
     if st:
         earned = [s for s in TROPHY_SPECS if tier(years if s[1] == "years" else st[s[1]], s[2])[0] >= 0]
         specs = earned or TROPHY_SPECS
