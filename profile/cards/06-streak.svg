@@ -5,7 +5,7 @@
 .fl{animation:fl 1.4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center bottom}@keyframes fl{0%{transform:scale(1,1)}100%{transform:scale(.9,1.08)}}.fi{animation:fi .8s ease-out both}@keyframes fi{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:none}}
 </style>
 <rect x="1" y="1" width="998" height="208" rx="18" fill="#0f1115" stroke="#262a31"/>
-<g class="fi"><text x="180" y="112" text-anchor="middle" class="s" font-size="44" font-weight="800" fill="#f0efe9">134</text><text x="180" y="142" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#dcdad4">Total Contributions</text><text x="180" y="163" text-anchor="middle" class="m" font-size="10" fill="#5b616b">Dec 21, 2025 – Present</text></g>
+<g class="fi"><text x="180" y="112" text-anchor="middle" class="s" font-size="44" font-weight="800" fill="#f0efe9">135</text><text x="180" y="142" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#dcdad4">Total Contributions</text><text x="180" y="163" text-anchor="middle" class="m" font-size="10" fill="#5b616b">Dec 21, 2025 – Present</text></g>
 <line x1="335" y1="40" x2="335" y2="170" stroke="#262a31"/><line x1="665" y1="40" x2="665" y2="170" stroke="#262a31"/>
 <circle cx="500" cy="104" r="42" fill="none" stroke="#22262d" stroke-width="6"/>
 <circle cx="500" cy="104" r="42" fill="none" stroke="#ff8a3d" stroke-width="6" stroke-linecap="round" transform="rotate(-90 500 104)" stroke-dasharray="8.8 263.9"><animate attributeName="stroke-dasharray" values="0 263.9;8.8 263.9" dur="1.4s" fill="freeze"/></circle>
