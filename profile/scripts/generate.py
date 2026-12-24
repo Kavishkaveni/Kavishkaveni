@@ -256,14 +256,12 @@ def card_header(cfg, st):
                 f'<animateMotion dur="36s" repeatCount="indefinite" begin="{begin:.2f}s" path="{path}"/></g>\n')
 
     x0 = 485
-    out += (f'<g class="rise"><text x="{x0}" y="92" class="m" font-size="13" fill="{MUTED}">~/github '
-            f'<tspan fill="{GREEN}">$</tspan> whoami</text></g>\n')
-    name_size = 40 if len(cfg["name"]) <= 20 else 34
-    out += (f'<g class="rise" style="animation-delay:.15s"><text x="{x0}" y="142" class="s" font-size="{name_size}" '
+        name_size = 40 if len(cfg["name"]) <= 20 else 34
+    out += (f'<g class="rise" style="animation-delay:.15s"><text x="{x0}" y="112" class="s" font-size="{name_size}" '
             f'font-weight="800" fill="{TEXT}" letter-spacing="-.5">{esc(cfg["name"])}</text></g>\n')
-    out += typing_lines(cfg["roles"], x0, 186, 19, YELLOW)
+    out += typing_lines(cfg["roles"], x0, 164, 22, YELLOW)
     info = [("pin", cfg.get("location")), ("work", cfg.get("work")), ("bolt", cfg.get("learning"))]
-    y = 226
+    y = 212
     for kind, text in info:
         if not text:
             continue
@@ -273,6 +271,7 @@ def card_header(cfg, st):
     out += f'<line x1="{x0}" y1="{y + 2}" x2="{W - 40}" y2="{y + 2}" stroke="{LINE}"/>\n'
     nums = [("followers", st and st["followers"]), ("public repos", st and st["public_repos"]),
             ("stars", st and st["stars"]), ("contributions / yr", st and st["contrib_year"])]
+    nums = [n for n in nums if n[1]] or nums
     nx = x0
     for i, (label, val) in enumerate(nums):
         out += (f'<g class="rise" style="animation-delay:{.5 + i * .12:.2f}s">'
