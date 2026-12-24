@@ -774,9 +774,13 @@ def card_trophies(cfg, st):
     if st:
         created = dt.datetime.fromisoformat(st["created_at"].replace("Z", "+00:00")).date()
         years = (dt.date.today() - created).days / 365.25
-    n = len(TROPHY_SPECS)
+        specs = TROPHY_SPECS
+    if st:
+        earned = [s for s in TROPHY_SPECS if tier(years if s[1] == "years" else st[s[1]], s[2])[0] >= 0]
+        specs = earned or TROPHY_SPECS
+    n = len(specs)
     gapx = (W - 80) / n
-    for i, (label, key, th) in enumerate(TROPHY_SPECS):
+    for i, (label, key, th) in enumerate(specs):
         cx = 40 + gapx * i + gapx / 2
         val = years if key == "years" else (st[key] if st else 0)
         idx, prog = tier(val, th) if st else (-1, 0.04)
