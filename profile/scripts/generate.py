@@ -256,7 +256,7 @@ def card_header(cfg, st):
                 f'<animateMotion dur="36s" repeatCount="indefinite" begin="{begin:.2f}s" path="{path}"/></g>\n')
 
     x0 = 485
-        name_size = 40 if len(cfg["name"]) <= 20 else 34
+    name_size = 40 if len(cfg["name"]) <= 20 else 34
     out += (f'<g class="rise" style="animation-delay:.15s"><text x="{x0}" y="112" class="s" font-size="{name_size}" '
             f'font-weight="800" fill="{TEXT}" letter-spacing="-.5">{esc(cfg["name"])}</text></g>\n')
     out += typing_lines(cfg["roles"], x0, 164, 22, YELLOW)
