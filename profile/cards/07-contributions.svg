@@ -390,6 +390,7 @@
 <rect class="c" style="animation-delay:1.86s" x="932.2" y="132.8" width="12.8" height="12.8" rx="3" fill="#1b1f25"><title>2026-12-22: 0</title></rect>
 <rect class="c" style="animation-delay:1.88s" x="932.2" y="149.2" width="12.8" height="12.8" rx="3" fill="#1b1f25"><title>2026-12-23: 0</title></rect>
 <rect class="c" style="animation-delay:1.90s" x="932.2" y="165.6" width="12.8" height="12.8" rx="3" fill="#ffd166"><title>2026-12-24: 10</title></rect>
+<rect class="c" style="animation-delay:1.92s" x="932.2" y="182.0" width="12.8" height="12.8" rx="3" fill="#1b1f25"><title>2026-12-25: 0</title></rect>
 <text x="69.39999999999992" y="126.4" text-anchor="end" class="m" font-size="9.5" fill="#5b616b">Mon</text>
 <text x="69.39999999999992" y="159.2" text-anchor="end" class="m" font-size="9.5" fill="#5b616b">Wed</text>
 <text x="69.39999999999992" y="192.0" text-anchor="end" class="m" font-size="9.5" fill="#5b616b">Fri</text>
