@@ -205,5 +205,5 @@
 <g class="rise" style="animation-delay:.35s"><path transform="translate(487,253)" d="M6 0 0 9h4l-1 7 7-10H6z" fill="#7ee2a8"/><text x="509" y="266" class="s" font-size="14" fill="#c9ccd1">Learning: AI Engineering · Machine Learning</text></g>
 <line x1="485" y1="295" x2="960" y2="295" stroke="#262a31"/>
 <g class="rise" style="animation-delay:0.50s"><text x="485" y="339" class="s" font-size="28" font-weight="800" fill="#f0efe9">11</text><text x="485" y="357" class="m" font-size="10" fill="#5b616b">public repos</text></g>
-<g class="rise" style="animation-delay:0.62s"><text x="590" y="339" class="s" font-size="28" font-weight="800" fill="#f0efe9">137</text><text x="590" y="357" class="m" font-size="10" fill="#5b616b">contributions / yr</text></g>
+<g class="rise" style="animation-delay:0.62s"><text x="590" y="339" class="s" font-size="28" font-weight="800" fill="#f0efe9">126</text><text x="590" y="357" class="m" font-size="10" fill="#5b616b">contributions / yr</text></g>
 </svg>
