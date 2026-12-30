@@ -204,6 +204,6 @@
 <g class="rise" style="animation-delay:.35s"><g transform="translate(485,228)" fill="none" stroke="#ffd166" stroke-width="1.6"><rect x="0" y="3" width="14" height="10" rx="2"/><path d="M4.5 3V1h5v2"/></g><text x="509" y="239" class="s" font-size="14" fill="#c9ccd1">QCETL (Private) Limited · since July 2025</text></g>
 <g class="rise" style="animation-delay:.35s"><path transform="translate(487,253)" d="M6 0 0 9h4l-1 7 7-10H6z" fill="#7ee2a8"/><text x="509" y="266" class="s" font-size="14" fill="#c9ccd1">Learning: AI Engineering · Machine Learning</text></g>
 <line x1="485" y1="295" x2="960" y2="295" stroke="#262a31"/>
-<g class="rise" style="animation-delay:0.50s"><text x="485" y="339" class="s" font-size="28" font-weight="800" fill="#f0efe9">12</text><text x="485" y="357" class="m" font-size="10" fill="#5b616b">public repos</text></g>
-<g class="rise" style="animation-delay:0.62s"><text x="590" y="339" class="s" font-size="28" font-weight="800" fill="#f0efe9">128</text><text x="590" y="357" class="m" font-size="10" fill="#5b616b">contributions / yr</text></g>
+<g class="rise" style="animation-delay:0.50s"><text x="485" y="339" class="s" font-size="28" font-weight="800" fill="#f0efe9">13</text><text x="485" y="357" class="m" font-size="10" fill="#5b616b">public repos</text></g>
+<g class="rise" style="animation-delay:0.62s"><text x="590" y="339" class="s" font-size="28" font-weight="800" fill="#f0efe9">130</text><text x="590" y="357" class="m" font-size="10" fill="#5b616b">contributions / yr</text></g>
 </svg>
