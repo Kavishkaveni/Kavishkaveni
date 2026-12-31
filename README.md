@@ -11,13 +11,14 @@
 
 <img src="profile/cards/03-tech-stack.svg?v=202612300659" width="100%" alt="Tech stack: Flutter, Dart, React, Next.js, TypeScript, Python, FastAPI, Rust, .NET, PostgreSQL, Docker, GitHub Actions and more"/>
 
-<img src="profile/cards/04-stats.svg?v=202612300659" width="49%" alt="GitHub stats"/>
-<img src="profile/cards/05-languages.svg?v=202612300659" width="49%" alt="Most used languages"/>
+<img src="profile/cards/05-languages.svg?v=202612300659" width="100%" alt="Most used languages"/>
 
 <img src="profile/cards/06-streak.svg?v=202612300659" width="100%" alt="Contribution streak"/>
 
 <a href="https://github.com/Kavishkaveni/mini-banking-api"><img src="profile/cards/10-project-mini-banking-api.svg?v=202612300659" width="49%" alt="mini-banking-api"/></a>
 <a href="https://github.com/Kavishkaveni/fraud-detection-api"><img src="profile/cards/10-project-fraud-detection-api.svg?v=202612300659" width="49%" alt="fraud-detection-api"/></a>
+<a href="https://github.com/Kavishkaveni/inventory-api-rust"><img src="profile/cards/10-project-inventory-api-rust.svg" width="49%" alt="inventory-api-rust"/></a>
+<a href="https://github.com/Kavishkaveni/library-management-api"><img src="profile/cards/10-project-library-management-api.svg" width="49%" alt="library-management-api"/></a>
 
 <img src="profile/cards/11-footer.svg?v=202612300659" width="100%" alt="Thanks for visiting"/>
 
