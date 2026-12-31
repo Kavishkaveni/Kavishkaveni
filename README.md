@@ -11,7 +11,7 @@
 
 <img src="profile/cards/03-tech-stack.svg?v=202612300659" width="100%" alt="Tech stack: Flutter, Dart, React, Next.js, TypeScript, Python, FastAPI, Rust, .NET, PostgreSQL, Docker, GitHub Actions and more"/>
 
-<img src="profile/cards/04-shipped-quote.svg" width="49%" alt="Shipped lately and dev quote"/>
+<img src="profile/cards/04-shipped-quote.svg?v=2" width="49%" alt="Shipped lately and dev quote"/>
 <img src="profile/cards/05-languages.svg?v=202612300659" width="49%" alt="Most used languages"/>
 
 <img src="profile/cards/06-streak.svg?v=202612300659" width="100%" alt="Contribution streak"/>
